@@ -1,0 +1,134 @@
+{
+  "label": "hot_jupiter",
+  "synthetic_data": true,
+  "disclaimer": "Synthetic light curve generated in-repo; not a real exoplanet detection.",
+  "n_points": 3889,
+  "baseline_days": 27.0,
+  "cadence_minutes": 10.000000000000284,
+  "noise_sigma_ppm": 1000.0000000000001,
+  "detrend_window_days": 1.5,
+  "bls": {
+    "period_days": 3.526220614828193,
+    "t0_days": 1.3047016274864314,
+    "duration_days": 0.12341772151898678,
+    "depth": 0.009982640100308974,
+    "rp_rs": 0.09991316279804666,
+    "power": 13726.401416370576,
+    "snr": 117.159726085249,
+    "sde": 12.645239843141825,
+    "signal_residue": 0.0018787083952401286,
+    "n_periods_searched": 1662
+  },
+  "fit": {
+    "params": {
+      "period_days": 3.5237606135274095,
+      "t0_days": 1.3111875961468242,
+      "duration_days": 0.16088136279414125,
+      "depth": 0.01029694230533696,
+      "ingress_fraction": 0.15402946251946714,
+      "secondary_depth": 0.0,
+      "impact_parameter": 0.2,
+      "rp_rs": 0.10147385035237877,
+      "duty_cycle": 0.04565615557893795
+    },
+    "baseline": 1.0000337381720366,
+    "chi2": 4146.716776568435,
+    "reduced_chi2": 1.067915729221848,
+    "n_points": 3889,
+    "uncertainties": {
+      "method": "residual_bootstrap",
+      "n_bootstrap": 40,
+      "period_days": {
+        "sigma": 0.00018163020815521069,
+        "p16": 3.5235785662347365,
+        "p84": 3.5238973740744273,
+        "n_successful": 40
+      },
+      "t0_days": {
+        "sigma": 0.0006501404027724253,
+        "p16": 1.3106059488227682,
+        "p84": 1.3117498111119312,
+        "n_successful": 40
+      },
+      "duration_days": {
+        "sigma": 0.0013312968243921297,
+        "p16": 0.16035880910027833,
+        "p84": 0.16261311835447656,
+        "n_successful": 40
+      },
+      "depth": {
+        "sigma": 0.00010384307829933829,
+        "p16": 0.010224208982931372,
+        "p84": 0.010435634069935288,
+        "n_successful": 40
+      },
+      "ingress_fraction": {
+        "sigma": 0.006615595828247291,
+        "p16": 0.14827439565614758,
+        "p84": 0.16123390759166523,
+        "n_successful": 40
+      },
+      "rp_rs": {
+        "sigma": 0.0005110355189432449,
+        "p16": 0.10111482924621795,
+        "p84": 0.1021549276100058,
+        "n_successful": 40
+      }
+    }
+  },
+  "derived": {
+    "rp_rs": 0.10147385035237877,
+    "depth_ppm": 10296.942305336961,
+    "planet_radius_earth_radii_if_sunlike_host": 11.080734216002183,
+    "duty_cycle": 0.04565615557893795
+  },
+  "measured_snr": {
+    "depth": 0.010495390491967793,
+    "n_in_transit_core": 130,
+    "n_out_of_transit": 3519,
+    "snr": 119.66586315760829
+  },
+  "vetting": {
+    "verdict": "planet_candidate_synthetic",
+    "reasons": [],
+    "odd_even": {
+      "depth_odd": 0.010567575785811467,
+      "depth_even": 0.010435398303076049,
+      "depth_odd_err": 0.00012309149097933272,
+      "depth_even_err": 0.000125,
+      "n_odd_points": 66,
+      "n_even_points": 64,
+      "difference": 0.0001321774827354183,
+      "difference_significance_sigma": 0.7534384076922388,
+      "relative_difference": 0.012586549140709764,
+      "flagged": false
+    },
+    "secondary_eclipse": {
+      "secondary_depth": 5.525658772054243e-05,
+      "secondary_depth_err": 9.36585811581694e-05,
+      "n_secondary_points": 114,
+      "significance_sigma": 0.5899789110324639,
+      "depth_ratio_to_primary": 0.005366310316403603,
+      "flagged": false
+    },
+    "v_shaped": false
+  },
+  "ground_truth": {
+    "period_days": 3.524,
+    "t0_days": 1.31,
+    "duration_days": 0.16,
+    "depth": 0.01,
+    "ingress_fraction": 0.12,
+    "secondary_depth": 0.0,
+    "impact_parameter": 0.2,
+    "rp_rs": 0.1,
+    "duty_cycle": 0.04540295119182747
+  },
+  "recovery": {
+    "period_error_days": -0.00023938647259047485,
+    "period_relative_error": -6.793032706880671e-05,
+    "depth_error_ppm": 296.94230533696026,
+    "duration_error_days": 0.0008813627941412494,
+    "bls_period_relative_error": 0.0006301404166268828
+  }
+}

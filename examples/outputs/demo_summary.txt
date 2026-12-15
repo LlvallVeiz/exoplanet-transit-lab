@@ -1,0 +1,24 @@
+$ python3 examples/hot_jupiter_demo.py
+hot_jupiter        | truth P=3.5240 d depth=10000 ppm | BLS P=3.52622 d SDE=12.6 SNR=117.2 | fit depth=10297 ppm Rp/Rs=0.1015 T14=0.161 d | planet_candidate_synthetic
+fit period      : 3.523761 d (truth 3.524000 d, sigma 1.82e-04 d)
+fit depth       : 10297 ppm (truth 10000 ppm, sigma 104 ppm)
+fit Rp/Rs       : 0.1015 (truth 0.1000)
+odd-even        : 0.75 sigma (not flagged)
+verdict         : planet_candidate_synthetic
+reports written : /home/hatch/workspace/github-daily/big-daily/exoplanet-transit-lab/examples/outputs/hot_jupiter_report.md, /home/hatch/workspace/github-daily/big-daily/exoplanet-transit-lab/examples/outputs/hot_jupiter_report.json
+
+$ python3 examples/super_earth_demo.py
+forecast SNR (analytic): 9.9
+super_earth        | truth P=9.8700 d depth=400 ppm | BLS P=9.87045 d SDE=15.6 SNR=9.1 | fit depth=434 ppm Rp/Rs=0.0208 T14=0.119 d | planet_candidate_synthetic
+fit period      : 9.872240 d (truth 9.870000 d)
+fit depth       : 434 ppm (truth 400 ppm)
+verdict         : planet_candidate_synthetic
+
+$ python3 examples/eclipsing_binary_demo.py
+eclipsing_binary   | truth P=6.2140 d depth=25000 ppm | BLS P=3.10708 d SDE=11.0 SNR=243.7 | fit depth=20314 ppm Rp/Rs=0.1425 T14=0.217 d | false_positive_suspect
+true period     : 6.2140 d (BLS found 3.10708 d = P/2)
+odd depth       : 15874 ppm
+even depth      : 24582 ppm
+odd-even diff   : 53.7 sigma (43% relative)
+verdict         : false_positive_suspect
+flag            : odd-even depths differ by 53.7 sigma (43% relative): classic eclipsing-binary-at-half-period signature

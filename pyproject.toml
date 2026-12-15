@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exoplanet-transit-lab"
+version = "1.0.0"
+description = "Synthetic exoplanet transit light curves, from-scratch Box Least Squares search, trapezoid fitting, bootstrap uncertainties, and false-positive vetting (NumPy core)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Rivaldy Pratama" }]
+keywords = ["exoplanet", "transit", "box-least-squares", "light-curve",
+            "signal-processing", "astronomy", "python", "numpy"]
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.6"]
+
+[project.scripts]
+exoplanet-transit-lab = "exoplanet_transit_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

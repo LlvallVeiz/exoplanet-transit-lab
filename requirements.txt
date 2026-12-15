@@ -1,0 +1,4 @@
+# Core pipeline needs NumPy only.
+numpy>=1.24
+# Preview figure generation only (scripts/make_preview.py).
+matplotlib>=3.6
